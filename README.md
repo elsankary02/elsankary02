@@ -24,45 +24,50 @@
 <a href="https://github.com/elsankary02/Masrofy">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/masrofy-dark.svg">
-    <img alt="Masrofy" src="./assets/masrofy-light.svg" width="100%">
+    <img alt="Masrofy — Personal Finance Tracker" src="./assets/masrofy-light.svg" width="100%">
   </picture>
 </a>
 
 ## 🚀 More Projects
 
-<a href="https://github.com/elsankary02/invesier_app">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/invesier-dark.svg">
-    <img alt="Invesier" src="./assets/invesier-light.svg" width="100%">
-  </picture>
-</a>
-
-<br>
-
-<a href="https://github.com/elsankary02/dalel_app">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dalel-dark.svg">
-    <img alt="Dalel" src="./assets/dalel-light.svg" width="100%">
-  </picture>
-</a>
-
-<br>
-
-<a href="https://github.com/elsankary02/bookly">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/bookly-dark.svg">
-    <img alt="Bookly" src="./assets/bookly-light.svg" width="100%">
-  </picture>
-</a>
-
-<br>
-
-<a href="https://github.com/elsankary02/food_ninja">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/food_ninja-dark.svg">
-    <img alt="Food Ninja" src="./assets/food_ninja-light.svg" width="100%">
-  </picture>
-</a>
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/elsankary02/invesier_app">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/invesier-dark.svg">
+          <img alt="Invesier" src="./assets/invesier-light.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/elsankary02/dalel_app">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/dalel-dark.svg">
+          <img alt="Dalel" src="./assets/dalel-light.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/elsankary02/bookly">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/bookly-dark.svg">
+          <img alt="Bookly" src="./assets/bookly-light.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/elsankary02/food_ninja">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/food_ninja-dark.svg">
+          <img alt="Food Ninja" src="./assets/food_ninja-light.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ## 🛠️ Tech Stack
 
@@ -95,3 +100,8 @@
   <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=elsankary02&show_icons=true&theme=tokyonight&hide_border=true&count_private=false">
   <img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elsankary02&theme=tokyonight&hide_border=true&layout=compact">
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+  <img alt="Thanks for stopping by" src="./assets/footer-light.svg" width="100%">
+</picture>
