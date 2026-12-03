@@ -29,8 +29,8 @@ class MohamedIbrahim {
 
 ## 🎯 How I Build
 
-| 🏗️ Clean Structure | ⚡ Smooth UX & RTL | 🔧 Practical & Scalable |
-|---|---|---|
+| 🏗️ Clean Structure                                                                                           | ⚡ Smooth UX & RTL                                                                                       | 🔧 Practical & Scalable                                                                               |
+| ------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
 | Feature-first organization, Clean Architecture, and BLoC/Cubit or Riverpod keep code clear and maintainable. | Responsive layouts, light & dark themes, and full Arabic/English localization built into the experience. | Focused on real user flows, clean API/Firebase integration, and reusable components that grow easily. |
 
 ## ⭐ Featured Project: Masrofy
@@ -43,6 +43,7 @@ class MohamedIbrahim {
 </a>
 
 **[Masrofy](https://github.com/elsankary02/Masrofy)** is a personal finance tracking app built with Flutter, Cubit, and GoRouter.
+
 - 💰 **Finance overview:** track income, daily expenses, debts, and savings goals clearly.
 - 🌐 **Bilingual & themed:** supports Arabic and English alongside light and dark modes.
 
@@ -91,21 +92,21 @@ class MohamedIbrahim {
 
 ## 🛠️ Tech Stack
 
-| Area | Tools & Technologies |
-|---|---|
-| **Mobile** | Flutter, Dart, Material Design, Responsive & Adaptive UI, GoRouter, AutoRoute |
-| **State Management** | BLoC, Cubit, Riverpod |
-| **Architecture** | Clean Architecture, MVVM, SOLID Principles, Design Patterns |
+| Area                  | Tools & Technologies                                                                    |
+| --------------------- | --------------------------------------------------------------------------------------- |
+| **Mobile**            | Flutter, Dart, Material Design, Responsive & Adaptive UI, GoRouter, AutoRoute           |
+| **State Management**  | BLoC, Cubit, Riverpod                                                                   |
+| **Architecture**      | Clean Architecture, MVVM, SOLID Principles, Design Patterns                             |
 | **Backend & Storage** | Firebase (Auth, Firestore, Push Notifications), REST APIs, Dio, Hive, SharedPreferences |
-| **Tools & Learning** | Git, GitHub, VS Code, Android Studio, Postman, Figma · Learning PHP & Laravel |
+| **Tools & Learning**  | Git, GitHub, VS Code, Android Studio, Postman, Figma · Learning PHP & Laravel           |
 
 </div>
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=elsankary02&show_icons=true&theme=tokyonight&hide_border=true&count_private=false">
-  <img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elsankary02&theme=tokyonight&hide_border=true&layout=compact">
+  <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=elsankary02&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elsankary02&theme=tokyonight&hide_border=true&layout=compact" />
 </p>
 
 <picture>
