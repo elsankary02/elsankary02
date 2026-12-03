@@ -1,30 +1,9 @@
-
-"""Generates featured-project banners (light + dark SVGs) for 5 apps.
-Run:  python3 tools/gen_spotlights.py
-
-Output:
-    assets/masrofy-dark.svg
-    assets/masrofy-light.svg
-    assets/card-invesier-dark.svg
-    assets/card-invesier-light.svg
-    assets/card-dalel-dark.svg
-    assets/card-dalel-light.svg
-    assets/card-bookly-dark.svg
-    assets/card-bookly-light.svg
-    assets/card-food_ninja-dark.svg
-    assets/card-food_ninja-light.svg
-
-Self-hosted SVG, CSS-only animation, switched off for prefers-reduced-motion.
-Each app has its own motif (coins, candles, pyramids, books, food),
-phone palette and layout.
-"""
-
+"""Generates featured-project banners (light + dark SVGs) for 5 apps."""
 import os
 from html import escape
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets")
 FONT = "'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif"
-ARFONT = "'Aref Ruqaa', 'Amiri', 'Noto Naskh Arabic', 'Traditional Arabic', serif"
 ARUI = "'Segoe UI', Tahoma, 'Noto Naskh Arabic', 'Geeza Pro', Arial, sans-serif"
 
 THEMES = {
@@ -44,1095 +23,216 @@ THEMES = {
     ),
 }
 
-REDUCED = """
-@media (prefers-reduced-motion: reduce) {
-    * { animation: none !important; }
-}
-"""
+REDUCED = "@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }"
 
-# Phone screen palettes copied from each app's real look.
-# Same palettes are used in light and dark banners.
-
-SP_MASROFY = dict(
-    screen="#0B1410", scard="#13221B", sline="#22362C",
-    stext="#EAF1EC", smuted="#93A59A"
-)
-
-SP_DALEL = dict(
-    screen="#FAF3EA", scard="#FFFFFF", sline="#EADFCB",
-    stext="#4A2C17", smuted="#8A6F58"
-)
-
-SP_BOOKLY = dict(
-    screen="#150F2B", scard="#201845", sline="#33295E",
-    stext="#F1ECFF", smuted="#A79ED0"
-)
-
-SP_FOOD = dict(
-    screen="#0A0F0C", scard="#141C17", sline="#233028",
-    stext="#ECF7EF", smuted="#9DB3A5"
-)
+SP_MASROFY = dict(screen="#0B1410", scard="#13221B", sline="#22362C", stext="#EAF1EC", smuted="#93A59A")
+SP_DALEL = dict(screen="#FAF3EA", scard="#FFFFFF", sline="#EADFCB", stext="#4A2C17", smuted="#8A6F58")
+SP_BOOKLY = dict(screen="#150F2B", scard="#201845", sline="#33295E", stext="#F1ECFF", smuted="#A79ED0")
+SP_FOOD = dict(screen="#0A0F0C", scard="#141C17", sline="#233028", stext="#ECF7EF", smuted="#9DB3A5")
 
 APPS = [
     dict(
-        slug="masrofy",
-        name="Masrofy",
-        ar="مصروفي",
+        slug="masrofy", name="Masrofy", ar="مصروفي",
         tag="Your money, in one simple place.",
-        desc=[
-            "Track income, expenses, debts and savings goals in an",
-            "Arabic-first personal finance app built with Flutter."
-        ],
-        feats=[
-            ("Smart tracking", "Income, expenses and daily totals at a glance."),
-            ("Debts & goals", "Stay on top of what you owe and what you save."),
-            ("Arabic & English", "Localized with Easy Localization.")
-        ],
+        desc=["Track income, expenses, debts and savings goals in an", "Arabic-first personal finance app built with Flutter."],
+        feats=[("Smart tracking", "Income, expenses and daily totals at a glance."), ("Debts & goals", "Stay on top of what you owe and what you save."), ("Arabic & English", "Localized with Easy Localization.")],
         stack=["Flutter", "Cubit", "GoRouter", "Easy Localization"],
-        acc=["#34D399", "#10B981", "#FACC15"],
-        hero=["#047857", "#10B981"],
-        fc=["#10B981", "#FACC15", "#14B8A6"],
-        logo="wallet",
-        motif="coins",
+        acc=["#34D399", "#10B981", "#FACC15"], hero=["#047857", "#10B981"],
         spal=SP_MASROFY,
-        layout="pair",
         screens=[
-            (
-                "dash",
-                dict(
-                    rtl=True,
-                    hi="مرحبا بك في مصروفي",
-                    title="الملخص المالي",
-                    lab="إجمالي الرصيد",
-                    val="4,900",
-                    unit="ج.م",
-                    sub="إجمالي الدخل 19,500",
-                    tiles=["الأهداف", "الديون", "دخل", "مصروف"],
-                    rows=[
-                        ("مصاريف اليوم", "6,000", "#F87171"),
-                        ("دخل الشهر", "10,900", "#34D399")
-                    ]
-                )
-            ),
-            (
-                "list",
-                dict(
-                    rtl=True,
-                    title="المعاملات",
-                    sub="هذا الشهر",
-                    rows=[
-                        ("راتب", "دخل", "+10,906", "#34D399", "#10B981"),
-                        ("تسوق", "مصروف", "-4,000", "#F87171", "#FACC15"),
-                        ("مواصلات", "مصروف", "-1,000", "#F87171", "#06B6D4"),
-                        ("فواتير", "مصروف", "-1,000", "#F87171", "#8B5CF6")
-                    ]
-                )
-            )
+            ("dash", dict(rtl=True, hi="مرحبا بك في مصروفي", title="الملخص المالي", lab="إجمالي الرصيد", val="4,900 ج.م", sub="إجمالي الدخل 19,500",
+                          rows=[("مصاريف اليوم", "6,000", "#F87171"), ("دخل الشهر", "10,900", "#34D399")])),
+            ("list", dict(rtl=True, title="المعاملات", sub="هذا الشهر",
+                          rows=[("راتب", "دخل", "+10,906", "#34D399"), ("تسوق", "مصروف", "-4,000", "#F87171"), ("مواصلات", "مصروف", "-1,000", "#F87171")]))
         ]
     ),
-
     dict(
-        slug="invesier",
-        name="Invesier",
-        ar=None,
+        slug="invesier", name="Invesier", ar=None,
         tag="Invest smarter, one tap at a time.",
-        desc=[
-            "A modern investing app built with Flutter: typed state,",
-            "typed routing and smooth, polished animations."
-        ],
-        feats=[
-            ("Portfolio overview", "Balance, performance and a clean watchlist."),
-            ("Typed state & routing", "Riverpod code generation with AutoRoute."),
-            ("Polished motion", "Advanced animations and live API data via Dio.")
-        ],
-        stack=[
-            "Flutter", "Riverpod (codegen)", "AutoRoute",
-            "Dio", "Animations", "Light & Dark"
-        ],
-        acc=["#14B8A6", "#0EA5E9", "#6366F1"],
-        hero=["#0F766E", "#4F46E5"],
-        fc=["#22C55E", "#13B9FD", "#F59E0B"],
-        logo="chart",
-        motif="candles",
-        spal=None,
-        layout="pair",
-        screens=[
-            (
-                "dash",
-                dict(
-                    hi="Good morning",
-                    title="Portfolio",
-                    lab="Total balance",
-                    val="$12,480",
-                    sub="▲ 4.2% this week",
-                    tiles=None,
-                    rows=[
-                        ("Gold", "+1.8%", "#16A34A"),
-                        ("Tech fund", "+3.4%", "#16A34A"),
-                        ("Bonds", "-0.6%", "#DC2626")
-                    ]
-                )
-            ),
-            (
-                "list",
-                dict(
-                    title="Leaderboard",
-                    sub="Compete for rewards",
-                    rows=[
-                        ("Sara M.", "Top investor", "+12.4%", "#16A34A", "#14B8A6"),
-                        ("Omar K.", "Rank 2", "+9.8%", "#16A34A", "#0EA5E9"),
-                        ("Lina A.", "Rank 3", "+7.1%", "#16A34A", "#6366F1"),
-                        ("You", "Rank 12", "+3.4%", "#16A34A", "#F59E0B")
-                    ]
-                )
-            )
-        ]
-    ),
-
-    dict(
-        slug="dalel",
-        name="Dalel",
-        ar=None,
-        tag="Explore history, one era at a time.",
-        desc=[
-            "An interactive history app: eras, figures, wars and books,",
-            "with sign-in powered by Firebase."
-        ],
-        feats=[
-            ("Historical eras", "Ancient Egypt, the Islamic era and more."),
-            ("Figures & wars", "Characters, battles and souvenirs to explore."),
-            ("History books", "Browse books alongside each period.")
-        ],
-        stack=["Flutter", "Cubit", "Firebase", "GetIt"],
-        acc=["#F59E0B", "#D97706", "#B45309"],
-        hero=["#92400E", "#D97706"],
-        fc=["#F59E0B", "#D97706", "#8B5CF6"],
-        logo="pyramid",
-        motif="pyramids",
-        spal=SP_DALEL,
-        layout="pair",
-        screens=[
-            (
-                "list",
-                dict(
-                    title="Dalel",
-                    sub="Historical periods",
-                    chips=["Ancient Egypt", "Islamic Era"],
-                    rows=[
-                        ("The Hyksos Invasion", "War", "", "#D97706", "#D97706"),
-                        ("Battle of Megiddo", "War", "", "#D97706", "#B45309"),
-                        ("Saladin", "Character", "", "#D97706", "#F59E0B"),
-                        ("Napoleon", "Character", "", "#D97706", "#92400E")
-                    ]
-                )
-            ),
-            (
-                "list",
-                dict(
-                    title="About Saladin",
-                    sub="Historical character",
-                    rows=[
-                        ("Early life", "Born in Tikrit", "", "#D97706", "#F59E0B"),
-                        ("Campaigns", "Hattin, 1187", "", "#D97706", "#B45309"),
-                        ("Legacy", "Ayyubid dynasty", "", "#D97706", "#D97706")
-                    ]
-                )
-            )
-        ]
-    ),
-
-    dict(
-        slug="bookly",
-        name="Bookly",
-        ar=None,
-        tag="Your next book is here.",
-        desc=[
-            "Discover and preview free books with Clean Architecture,",
-            "BLoC and the Google Books API."
-        ],
-        feats=[
-            ("Browse & search", "Thousands of free books from Google Books."),
-            ("Details & preview", "Ratings, page counts and a built-in preview."),
-            ("Dark mode", "Comfortable reading, day and night.")
-        ],
-        stack=["Flutter", "BLoC", "GetIt", "GoRouter"],
-        acc=["#A78BFA", "#7C3AED", "#6366F1"],
-        hero=["#5B21B6", "#8B5CF6"],
-        fc=["#8B5CF6", "#6366F1", "#F59E0B"],
-        logo="book",
-        motif="books",
-        spal=SP_BOOKLY,
-        layout="fan3",
-        screens=[
-            (
-                "list",
-                dict(
-                    title="Newest Books",
-                    sub="Free to read",
-                    search=True,
-                    rows=[
-                        ("Magic of Computer Science", "Donald Kossmann", "4.5 ★", "#F59E0B", "#06B6D4"),
-                        ("Future of Computing", "U.S. Congress", "4.5 ★", "#F59E0B", "#8B5CF6"),
-                        ("CS Education, 21st Century", "Tony Greening", "4.5 ★", "#F59E0B", "#6366F1")
-                    ]
-                )
-            ),
-            (
-                "list",
-                dict(
-                    title="Explore Books",
-                    sub="By category",
-                    chips=["Psychology", "Art", "Biography"],
-                    rows=[
-                        ("Positive Psychology", "Mangal S.K.", "4.5 ★", "#F59E0B", "#10B981"),
-                        ("Oxford Handbook", "David H. Barlow", "4.5 ★", "#F59E0B", "#EC4899"),
-                        ("Psychology", "C. H. Judd", "4.5 ★", "#F59E0B", "#F59E0B")
-                    ]
-                )
-            ),
-            (
-                "detail",
-                dict(
-                    cover=["#B45309", "#FBBF24"],
-                    title="Book details",
-                    sub="Free · Preview available",
-                    stats=[
-                        ("4.5 ★", "rating"),
-                        ("288", "pages"),
-                        ("120", "count")
-                    ],
-                    btn="Preview"
-                )
-            )
-        ]
-    ),
-
-    dict(
-        slug="food_ninja",
-        name="Food Ninja",
-        ar=None,
-        tag="Deliver your favorite food.",
-        desc=[
-            "A food and grocery delivery app with smooth navigation,",
-            "OTP sign-in and a polished dark and light UI."
-        ],
-        feats=[
-            ("Food & grocery", "Beverages, groceries and daily deals."),
-            ("Cart & checkout", "Product details, basket and order flow."),
-            ("Arabic | English", "Bilingual, with light and dark modes.")
-        ],
+        desc=["A modern investing app built with Flutter: typed state,", "typed routing and smooth, polished animations."],
+        feats=[("Portfolio overview", "Balance, performance and a clean watchlist."), ("Typed state & routing", "Riverpod code generation with AutoRoute."), ("Polished motion", "Advanced animations and live API data via Dio.")],
         stack=["Flutter", "Riverpod", "AutoRoute", "Dio"],
-        acc=["#4ADE80", "#22C55E", "#F59E0B"],
-        hero=["#15803D", "#22C55E"],
-        fc=["#22C55E", "#F59E0B", "#06B6D4"],
-        logo="food",
-        motif="food",
-        spal=SP_FOOD,
-        layout="fan3",
+        acc=["#14B8A6", "#0EA5E9", "#6366F1"], hero=["#0F766E", "#4F46E5"],
+        spal=None,
         screens=[
-            (
-                "list",
-                dict(
-                    title="Find Your Favorite Food",
-                    sub="What do you want to order?",
-                    search=True,
-                    chips=["Beverages", "Groceries"],
-                    rows=[
-                        ("Pepsi Can", "330ml", "$4.99", "#4ADE80", "#06B6D4"),
-                        ("Coca Cola Can", "325ml", "$4.99", "#4ADE80", "#EF4444")
-                    ]
-                )
-            ),
-            (
-                "list",
-                dict(
-                    title="My Cart",
-                    sub="3 items",
-                    rows=[
-                        ("Beef Bone", "1kg", "$4.99", "#4ADE80", "#EF4444"),
-                        ("Broiler Chicken", "1kg", "$4.99", "#4ADE80", "#F59E0B"),
-                        ("Egg Chicken Red", "1pcs", "$1.99", "#4ADE80", "#FACC15")
-                    ]
-                )
-            ),
-            (
-                "detail",
-                dict(
-                    cover=["#B91C1C", "#F87171"],
-                    title="Red Apple",
-                    sub="1kg, Price",
-                    stats=[
-                        ("1kg", "weight"),
-                        ("4.9", "rating"),
-                        ("$4.99", "price")
-                    ],
-                    btn="Add to basket"
-                )
-            )
+            ("dash", dict(hi="Good morning", title="Portfolio", lab="Total balance", val="$12,480", sub="▲ 4.2% this week",
+                          rows=[("Gold", "+1.8%", "#16A34A"), ("Tech fund", "+3.4%", "#16A34A")])),
+            ("list", dict(title="Leaderboard", sub="Compete for rewards",
+                          rows=[("Sara M.", "Top investor", "+12.4%", "#16A34A"), ("Omar K.", "Rank 2", "+9.8%", "#16A34A"), ("Lina A.", "Rank 3", "+7.1%", "#16A34A")]))
+        ]
+    ),
+    dict(
+        slug="dalel", name="Dalel", ar=None,
+        tag="Explore history, one era at a time.",
+        desc=["An interactive history app: eras, figures, wars and books,", "with sign-in powered by Firebase."],
+        feats=[("Historical eras", "Ancient Egypt, the Islamic era and more."), ("Figures & wars", "Characters, battles and souvenirs to explore."), ("History books", "Browse books alongside each period.")],
+        stack=["Flutter", "Cubit", "Firebase", "GetIt"],
+        acc=["#F59E0B", "#D97706", "#B45309"], hero=["#92400E", "#D97706"],
+        spal=SP_DALEL,
+        screens=[
+            ("list", dict(title="Dalel", sub="Historical periods",
+                          rows=[("Hyksos Invasion", "War", "", "#D97706"), ("Battle of Megiddo", "War", "", "#D97706"), ("Saladin", "Character", "", "#D97706")])),
+            ("list", dict(title="About Saladin", sub="Historical character",
+                          rows=[("Early life", "Born in Tikrit", "", "#D97706"), ("Campaigns", "Hattin, 1187", "", "#D97706"), ("Legacy", "Ayyubid dynasty", "", "#D97706")]))
+        ]
+    ),
+    dict(
+        slug="bookly", name="Bookly", ar=None,
+        tag="Your next book is here.",
+        desc=["Discover and preview free books with Clean Architecture,", "BLoC and the Google Books API."],
+        feats=[("Browse & search", "Thousands of free books from Google Books."), ("Details & preview", "Ratings, page counts and a built-in preview."), ("Dark mode", "Comfortable reading, day and night.")],
+        stack=["Flutter", "BLoC", "GetIt", "GoRouter"],
+        acc=["#A78BFA", "#7C3AED", "#6366F1"], hero=["#5B21B6", "#8B5CF6"],
+        spal=SP_BOOKLY,
+        screens=[
+            ("list", dict(title="Newest Books", sub="Free to read",
+                          rows=[("Computer Science", "D. Kossmann", "4.5 ★", "#F59E0B"), ("Future Computing", "U.S. Congress", "4.5 ★", "#F59E0B")])),
+            ("list", dict(title="Explore Books", sub="By category",
+                          rows=[("Psychology", "Mangal S.K.", "4.5 ★", "#F59E0B"), ("Oxford Handbook", "D. Barlow", "4.5 ★", "#F59E0B")]))
+        ]
+    ),
+    dict(
+        slug="food_ninja", name="Food Ninja", ar=None,
+        tag="Deliver your favorite food.",
+        desc=["A food and grocery delivery app with smooth navigation,", "OTP sign-in and a polished dark and light UI."],
+        feats=[("Food & grocery", "Beverages, groceries and daily deals."), ("Cart & checkout", "Product details, basket and order flow."), ("Arabic | English", "Bilingual, with light and dark modes.")],
+        stack=["Flutter", "Riverpod", "AutoRoute", "Dio"],
+        acc=["#4ADE80", "#22C55E", "#F59E0B"], hero=["#15803D", "#22C55E"],
+        spal=SP_FOOD,
+        screens=[
+            ("list", dict(title="Favorite Food", sub="Order now",
+                          rows=[("Pepsi Can", "330ml", "$4.99", "#4ADE80"), ("Coca Cola", "325ml", "$4.99", "#4ADE80")])),
+            ("list", dict(title="My Cart", sub="3 items",
+                          rows=[("Beef Bone", "1kg", "$4.99", "#4ADE80"), ("Broiler Chicken", "1kg", "$4.99", "#4ADE80")]))
         ]
     ),
 ]
 
 
-# ---------- background motifs ----------
-# Drawn behind the phones, inside the rounded clip.
+def render_phone(t, app, sc_kind, sc, x, y, w=155):
+    sp = app["spal"] or t
+    ff = ARUI if sc.get("rtl") else FONT
+    h, r, pad = w * 2.02, w * 0.14, w * 0.045
+    sx, sy, sw, sh = x + pad, y + pad, w - 2 * pad, h - 2 * pad
+    cx, cw = sx + 10, sw - 20
+    yy = sy + 24
+    out = [
+        f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{t["phone"]}" filter="url(#sh)"/>',
+        f'<rect x="{sx}" y="{sy}" width="{sw}" height="{sh}" rx="{r - pad}" fill="{sp["screen"]}"/>',
+        f'<rect x="{sx + sw/2 - 16}" y="{sy + 5}" width="32" height="6" rx="3" fill="{t["phone"]}"/>',
+    ]
+    if sc_kind == "dash":
+        out += [
+            f'<text x="{cx}" y="{yy + 7}" font-family="{ff}" font-size="7" fill="{sp["smuted"]}">{escape(sc["hi"])}</text>',
+            f'<text x="{cx}" y="{yy + 18}" font-family="{ff}" font-size="10.5" font-weight="700" fill="{sp["stext"]}">{escape(sc["title"])}</text>',
+        ]
+        yy += 26
+        out += [
+            f'<rect x="{cx}" y="{yy}" width="{cw}" height="56" rx="10" fill="url(#hero)"/>',
+            f'<text x="{cx + 9}" y="{yy + 14}" font-family="{ff}" font-size="6.5" fill="#fff" fill-opacity=".85">{escape(sc["lab"])}</text>',
+            f'<text x="{cx + 9}" y="{yy + 29}" font-family="{ff}" font-size="12" font-weight="700" fill="#fff">{escape(sc["val"])}</text>',
+            f'<text x="{cx + 9}" y="{yy + 42}" font-family="{ff}" font-size="6" fill="#D1FAE5">{escape(sc["sub"])}</text>',
+        ]
+        yy += 66
+        for i, (r_title, r_val, r_col) in enumerate(sc["rows"]):
+            ry = yy + i * 26
+            out += [
+                f'<rect x="{cx}" y="{ry}" width="{cw}" height="21" rx="6" fill="{sp["scard"]}" stroke="{sp["sline"]}"/>',
+                f'<text x="{cx + 8}" y="{ry + 13}" font-family="{ff}" font-size="6.5" font-weight="600" fill="{sp["stext"]}">{escape(r_title)}</text>',
+                f'<text x="{cx + cw - 8}" y="{ry + 13}" text-anchor="end" font-family="{ff}" font-size="6.5" font-weight="700" fill="{r_col}">{escape(r_val)}</text>',
+            ]
+    else:
+        out += [
+            f'<text x="{cx}" y="{yy + 10}" font-family="{ff}" font-size="10.5" font-weight="700" fill="{sp["stext"]}">{escape(sc["title"])}</text>',
+            f'<text x="{cx}" y="{yy + 21}" font-family="{ff}" font-size="7" fill="{sp["smuted"]}">{escape(sc["sub"])}</text>',
+        ]
+        yy += 30
+        for i, row in enumerate(sc["rows"]):
+            r_title, r_sub, r_val, r_col = row
+            ry = yy + i * 32
+            out += [
+                f'<rect x="{cx}" y="{ry}" width="{cw}" height="26" rx="7" fill="{sp["scard"]}" stroke="{sp["sline"]}"/>',
+                f'<text x="{cx + 8}" y="{ry + 11}" font-family="{ff}" font-size="6.8" font-weight="700" fill="{sp["stext"]}">{escape(r_title)}</text>',
+                f'<text x="{cx + 8}" y="{ry + 20}" font-family="{ff}" font-size="5.8" fill="{sp["smuted"]}">{escape(r_sub)}</text>',
+                f'<text x="{cx + cw - 8}" y="{ry + 15}" text-anchor="end" font-family="{ff}" font-size="6.8" font-weight="700" fill="{r_col}">{escape(r_val)}</text>',
+            ]
+    return "\n".join(out)
 
-def motif(kind, a):
-    c0, c1, c2 = a["acc"]
-    s = []
 
-    if kind == "coins":
-        for i, (x, y, r, sym) in enumerate([
-            (690, 84, 26, "$"),
-            (1128, 70, 18, "ج"),
-            (668, 400, 22, "ج"),
-            (1150, 330, 30, "$"),
-            (905, 532, 16, "$"),
-            (1060, 20, 14, "ج")
-        ]):
-            cls = "float" if i % 2 else "float2"
+def render_banner(t, app):
+    W, H = 1200, 380
+    c0, c1, c2 = app["acc"]
+    h0, h1 = app["hero"]
+    title_txt = f"{app['name']} · {app['ar']}" if app.get("ar") else app["name"]
 
-            s.append(
-                f'<g class="{cls}" opacity=".55">'
-                f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c2}" fill-opacity=".22" stroke="{c2}" stroke-opacity=".7" stroke-width="2"/>'
-                f'<circle cx="{x}" cy="{y}" r="{r*.72}" fill="none" stroke="{c2}" stroke-opacity=".5"/>'
-                f'<text x="{x}" y="{y+r*.36}" text-anchor="middle" font-family="{ARUI}" font-size="{r*1.05}" font-weight="800" fill="{c2}">{sym}</text>'
-                f'</g>'
-            )
-
-        for x, y, rot in [(610, 300, -12), (1120, 480, 10)]:
-            s.append(
-                f'<g transform="translate({x} {y}) rotate({rot})" opacity=".5">'
-                f'<rect width="48" height="62" rx="7" fill="{c0}" fill-opacity=".14" stroke="{c0}" stroke-opacity=".6" stroke-width="2"/>'
-                f'<rect x="9" y="12" width="30" height="4" rx="2" fill="{c0}" fill-opacity=".7"/>'
-                f'<rect x="9" y="24" width="22" height="4" rx="2" fill="{c0}" fill-opacity=".5"/>'
-                f'<rect x="9" y="36" width="26" height="4" rx="2" fill="{c0}" fill-opacity=".5"/>'
-                f'</g>'
-            )
-
-    elif kind == "candles":
-        hs = [60, 90, 70, 120, 100, 150, 130, 180, 160, 210, 190, 240, 220, 270]
-
-        for i, h in enumerate(hs):
-            x, up = 640 + i * 40, i % 3 != 1
-            col = c0 if up else c2
-            y = 548 - h
-
-            s.append(
-                f'<line x1="{x+7}" y1="{y-18}" x2="{x+7}" y2="{y+h*.6+12}" stroke="{col}" stroke-opacity=".35"/>'
-                f'<rect x="{x}" y="{y}" width="14" height="{h*.6}" rx="3" fill="{col}" fill-opacity=".22"/>'
-            )
-
-        s.append(
-            f'<path d="M620 470 L760 440 L860 455 L980 380 L1090 395 L1190 300" '
-            f'fill="none" stroke="{c0}" stroke-opacity=".45" stroke-width="2" stroke-dasharray="6 6"/>'
+    feats_svg = []
+    for i, (ft, fd) in enumerate(app["feats"]):
+        fy = 188 + i * 34
+        feats_svg.append(
+            f'<circle cx="64" cy="{fy - 4}" r="4.5" fill="{c0}"/>'
+            f'<text x="78" y="{fy}" font-family="{FONT}" font-size="15" font-weight="700" fill="{t["text"]}">{escape(ft)}:</text>'
+            f'<text x="{86 + len(ft) * 8.2}" y="{fy}" font-family="{FONT}" font-size="14.5" fill="{t["muted"]}">{escape(fd)}</text>'
         )
 
-    elif kind == "pyramids":
-        s.append(
-            f'<circle class="shine" cx="1040" cy="150" r="120" fill="{c0}" fill-opacity=".16"/>'
-            f'<circle cx="1040" cy="150" r="64" fill="{c0}" fill-opacity=".22"/>'
+    chips_svg, xx = [], 58
+    for s in app["stack"]:
+        cw = len(s) * 8 + 24
+        chips_svg.append(
+            f'<rect x="{xx}" y="310" width="{cw}" height="28" rx="14" fill="{t["chip"]}" stroke="{t["border"]}"/>'
+            f'<text x="{xx + cw/2}" y="328" text-anchor="middle" font-family="{FONT}" font-size="13" font-weight="600" fill="{t["text"]}">{escape(s)}</text>'
         )
+        xx += cw + 8
 
-        for pts, o in [
-            ("470,560 600,400 730,560", .30),
-            ("640,560 740,450 840,560", .22),
-            ("380,560 450,470 520,560", .20)
-        ]:
-            s.append(
-                f'<polygon points="{pts}" fill="{c0}" fill-opacity="{o}" stroke="{c1}" stroke-opacity=".5" stroke-width="2"/>'
-            )
+    p1 = render_phone(t, app, app["screens"][0][0], app["screens"][0][1], 830, 34, 155)
+    p2 = render_phone(t, app, app["screens"][1][0], app["screens"][1][1], 975, 58, 155)
 
-        s.append(
-            f'<polygon points="600,400 730,560 660,560" fill="{c2}" fill-opacity=".18"/>'
-        )
-
-        for i in range(10):
-            s.append(
-                f'<rect x="{610+i*26}" y="26" width="14" height="14" rx="3" fill="none" stroke="{c1}" stroke-opacity=".35"/>'
-            )
-
-    elif kind == "books":
-        cols = [c1, c2, c0, "#F59E0B", "#EC4899", "#06B6D4"]
-        x, i = -10, 0
-
-        while x < 1210:
-            w = 20 + (i * 7) % 16
-            h = 34 + (i * 13) % 26
-
-            s.append(
-                f'<rect x="{x}" y="{560-h}" width="{w}" height="{h+4}" rx="3" fill="{cols[i%6]}" fill-opacity=".38" stroke="{cols[i%6]}" stroke-opacity=".7"/>'
-                f'<rect x="{x+4}" y="{560-h+8}" width="{w-8}" height="3" fill="#fff" fill-opacity=".35"/>'
-            )
-
-            x += w + 3
-            i += 1
-
-        for bx, by, rot in [(660, 50, -14), (1120, 430, 12)]:
-            s.append(
-                f'<g class="float" opacity=".5" transform="translate({bx} {by}) rotate({rot})">'
-                f'<g fill="none" stroke="{c0}" stroke-width="3" stroke-linejoin="round">'
-                f'<path d="M-30 -20 H-4 Q0 -20 0 -16 V22 Q0 18 -4 18 H-30 Z"/>'
-                f'<path d="M30 -20 H4 Q0 -20 0 -16 V22 Q0 18 4 18 H30 Z"/>'
-                f'</g></g>'
-            )
-
-    elif kind == "food":
-        leaf = "M0 0 C 18 -34 62 -34 80 0 C 62 34 18 34 0 0 Z"
-
-        for x, y, rot, sc_ in [
-            (640, 60, -30, .9),
-            (1110, 24, 40, .8),
-            (640, 440, 25, 1.0),
-            (1130, 520, -150, .9),
-            (900, 20, 10, .6)
-        ]:
-            s.append(
-                f'<g class="float2" opacity=".5">'
-                f'<g transform="translate({x} {y}) rotate({rot}) scale({sc_})">'
-                f'<path d="{leaf}" fill="{c1}" fill-opacity=".35" stroke="{c1}" stroke-opacity=".8" stroke-width="2"/>'
-                f'<path d="M4 0 H76" stroke="{c1}" stroke-opacity=".7"/>'
-                f'</g></g>'
-            )
-
-        for x, y, r in [(690, 500, 22), (1150, 200, 18)]:
-            s.append(
-                f'<g class="float" opacity=".55">'
-                f'<circle cx="{x}" cy="{y}" r="{r}" fill="#EF4444" fill-opacity=".45" stroke="#EF4444" stroke-opacity=".8" stroke-width="2"/>'
-                f'<path d="M{x-7} {y-r+2} Q{x} {y-r-10} {x+7} {y-r+2}" fill="none" stroke="{c1}" stroke-width="3" stroke-linecap="round"/>'
-                f'</g>'
-            )
-
-        s.append(
-            f'<g opacity=".5">'
-            f'<circle cx="1085" cy="520" r="18" fill="{c2}" fill-opacity=".3" stroke="{c2}" stroke-width="2"/>'
-            f'<circle cx="1085" cy="520" r="9" fill="none" stroke="{c2}" stroke-opacity=".7"/>'
-            f'</g>'
-        )
-
-    return "".join(s)
-
-
-def defs(t, a):
-    return f"""<defs>
-  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="{a['acc'][0]}"/>
-    <stop offset=".55" stop-color="{a['acc'][1]}"/>
-    <stop offset="1" stop-color="{a['acc'][2]}"/>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{escape(app['name'])}">
+<style>
+  .f1 {{ animation: fl 6s ease-in-out infinite; }}
+  .f2 {{ animation: fl 7s ease-in-out -2s infinite; }}
+  @keyframes fl {{ 0%,100% {{ transform: translateY(0); }} 50% {{ transform: translateY(-8px); }} }}
+  {REDUCED}
+</style>
+<defs>
+  <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="{c0}"/><stop offset=".5" stop-color="{c1}"/><stop offset="1" stop-color="{c2}"/>
   </linearGradient>
-
   <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="{a['hero'][0]}"/>
-    <stop offset="1" stop-color="{a['hero'][1]}"/>
+    <stop offset="0" stop-color="{h0}"/><stop offset="1" stop-color="{h1}"/>
   </linearGradient>
-
-  <radialGradient id="g1">
-    <stop offset="0" stop-color="{a['acc'][1]}" stop-opacity="{t['glow_o']}"/>
-    <stop offset="1" stop-color="{a['acc'][1]}" stop-opacity="0"/>
-  </radialGradient>
-
-  <radialGradient id="g2">
-    <stop offset="0" stop-color="{a['acc'][2]}" stop-opacity="{t['glow_o']}"/>
-    <stop offset="1" stop-color="{a['acc'][2]}" stop-opacity="0"/>
-  </radialGradient>
-
-  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+  <radialGradient id="gl"><stop offset="0" stop-color="{c0}" stop-opacity="{t['glow_o']}"/><stop offset="1" stop-color="{c0}" stop-opacity="0"/></radialGradient>
+  <pattern id="gr" width="32" height="32" patternUnits="userSpaceOnUse">
     <path d="M32 0H0V32" fill="none" stroke="{t['grid']}" stroke-opacity="{t['grid_o']}"/>
   </pattern>
-
-  <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
-    <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity=".28"/>
+  <filter id="sh" x="-20%" y="-20%" width="140%" height="160%">
+    <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000" flood-opacity=".3"/>
   </filter>
-</defs>"""
-
-
-# ---------- phone screens ----------
-
-def nav(sx, sy, sw, sh, sc, u, a):
-    ny = sy + sh - 30 * u
-
-    p = [
-        f'<rect x="{sx}" y="{ny}" width="{sw}" height="{30*u}" fill="{sc["scard"]}"/>'
-    ]
-
-    for i in range(5):
-        nx = sx + sw * (i + .5) / 5
-
-        if i == 0:
-            p.append(
-                f'<rect x="{nx-11*u}" y="{ny+6*u}" width="{22*u}" height="{11*u}" '
-                f'rx="{5.5*u}" fill="{a["acc"][1]}" fill-opacity=".22"/>'
-            )
-
-        p.append(
-            f'<circle cx="{nx}" cy="{ny+11.5*u}" r="{3*u}" '
-            f'fill="{a["acc"][1] if i == 0 else sc["smuted"]}"/>'
-        )
-
-        p.append(
-            f'<rect x="{nx-7*u}" y="{ny+20*u}" width="{14*u}" height="{2.4*u}" '
-            f'rx="{1.2*u}" fill="{sc["smuted"]}" fill-opacity=".6"/>'
-        )
-
-    return p
-
-
-def row(cx, cw, ty, u, sc, title, sub, right, rcol, thumb, h=27, rtl=False):
-    ff = ARUI if rtl else FONT
-
-    if rtl:
-        tx, anc = cx + cw - 30 * u, "end"
-        thx = cx + cw - 23 * u
-        rx, ranc = cx + 8 * u, "start"
-    else:
-        tx, anc = cx + 30 * u, "start"
-        thx = cx + 6 * u
-        rx, ranc = cx + cw - 8 * u, "end"
-
-    p = [
-        f'<rect x="{cx}" y="{ty}" width="{cw}" height="{h*u}" '
-        f'rx="{8*u}" fill="{sc["scard"]}" stroke="{sc["sline"]}"/>',
-
-        f'<rect x="{thx}" y="{ty+(h-17)/2*u}" width="{17*u}" '
-        f'height="{17*u}" rx="{5*u}" fill="{thumb}" fill-opacity=".85"/>',
-
-        f'<text x="{tx}" y="{ty+(h/2-1 if sub else h/2+2.5)*u}" '
-        f'text-anchor="{anc}" font-family="{ff}" font-size="{6.8*u}" '
-        f'font-weight="700" fill="{sc["stext"]}">{escape(title)}</text>'
-    ]
-
-    if sub:
-        p.append(
-            f'<text x="{tx}" y="{ty+(h/2+7)*u}" text-anchor="{anc}" '
-            f'font-family="{ff}" font-size="{5.4*u}" fill="{sc["smuted"]}">'
-            f'{escape(sub)}</text>'
-        )
-
-    if right:
-        p.append(
-            f'<text x="{rx}" y="{ty+(h/2+3)*u}" text-anchor="{ranc}" '
-            f'font-family="{FONT}" font-size="{7*u}" font-weight="700" '
-            f'fill="{rcol}">{escape(right)}</text>'
-        )
-
-    return p
-
-
-def screen_list(sx, sy, sw, sh, sc, a, s):
-    u = sw / 200
-    cx = sx + 12 * u
-    cw = sw - 24 * u
-    yy = sy + 26 * u
-
-    rtl = s.get("rtl")
-    ff = ARUI if rtl else FONT
-    X = cx + cw if rtl else cx
-    an = "end" if rtl else "start"
-
-    p = [
-        f'<text x="{X}" y="{yy+10*u}" text-anchor="{an}" font-family="{ff}" '
-        f'font-size="{11*u}" font-weight="800" fill="{sc["stext"]}">'
-        f'{escape(s["title"])}</text>',
-
-        f'<text x="{X}" y="{yy+22*u}" text-anchor="{an}" font-family="{ff}" '
-        f'font-size="{6.4*u}" fill="{sc["smuted"]}">{escape(s["sub"])}</text>'
-    ]
-
-    yy += 32 * u
-
-    if s.get("search"):
-        ix = cx + cw - 10 * u if rtl else cx + 10 * u
-        bx = cx + cw - 69 * u if rtl else cx + 19 * u
-
-        p += [
-            f'<rect x="{cx}" y="{yy}" width="{cw}" height="{19*u}" '
-            f'rx="{9*u}" fill="{sc["scard"]}" stroke="{sc["sline"]}"/>',
-
-            f'<circle cx="{ix}" cy="{yy+9.5*u}" r="{3.2*u}" '
-            f'fill="none" stroke="{sc["smuted"]}" stroke-width="{1.2*u}"/>',
-
-            f'<rect x="{bx}" y="{yy+8*u}" width="{50*u}" height="{3*u}" '
-            f'rx="{1.5*u}" fill="{sc["smuted"]}" fill-opacity=".5"/>'
-        ]
-
-        yy += 26 * u
-
-    if s.get("chips"):
-        xx = cx
-
-        for i, c in enumerate(s["chips"]):
-            w = len(c) * 3.9 * u + 14 * u
-            x0 = (xx - w) if rtl else xx
-
-            if rtl:
-                xx = cx + cw if i == 0 else xx
-
-            p += [
-                f'<rect x="{x0}" y="{yy}" width="{w}" height="{15*u}" '
-                f'rx="{7.5*u}" fill="{a["acc"][1] if i == 0 else sc["scard"]}" '
-                f'stroke="{a["acc"][1] if i == 0 else sc["sline"]}"/>',
-
-                f'<text x="{x0+w/2}" y="{yy+10*u}" text-anchor="middle" '
-                f'font-family="{ff}" font-size="{6*u}" font-weight="600" '
-                f'fill="{"#fff" if i == 0 else sc["stext"]}">{escape(c)}</text>'
-            ]
-
-            xx = x0 - 5 * u if rtl else xx + w + 5 * u
-
-        yy += 22 * u
-
-    for i, r in enumerate(s["rows"]):
-        p += row(
-            cx, cw, yy + i * 33 * u, u, sc,
-            *r, rtl=rtl
-        )
-
-    return p + nav(sx, sy, sw, sh, sc, u, a)
-
-
-def screen_dash(sx, sy, sw, sh, sc, a, s):
-    u = sw / 200
-    cx = sx + 12 * u
-    cw = sw - 24 * u
-    yy = sy + 26 * u
-
-    rtl = s.get("rtl")
-    ff = ARUI if rtl else FONT
-    X = cx + cw if rtl else cx
-    an = "end" if rtl else "start"
-    av = sx + 22 * u if rtl else sx + sw - 22 * u
-
-    p = [
-        f'<text x="{X}" y="{yy+8*u}" text-anchor="{an}" font-family="{ff}" '
-        f'font-size="{7*u}" fill="{sc["smuted"]}">{escape(s["hi"])}</text>',
-
-        f'<text x="{X}" y="{yy+21*u}" text-anchor="{an}" font-family="{ff}" '
-        f'font-size="{12*u}" font-weight="800" fill="{sc["stext"]}">'
-        f'{escape(s["title"])}</text>',
-
-        f'<circle cx="{av}" cy="{yy+13*u}" r="{9*u}" '
-        f'fill="{a["acc"][1]}" fill-opacity=".2"/>'
-    ]
-
-    yy += 32 * u
-    hh = 78 * u
-    hx = cx + cw - 11 * u if rtl else cx + 11 * u
-
-    p += [
-        f'<rect x="{cx}" y="{yy}" width="{cw}" height="{hh}" '
-        f'rx="{12*u}" fill="url(#hero)"/>',
-
-        f'<text x="{hx}" y="{yy+17*u}" text-anchor="{an}" font-family="{ff}" '
-        f'font-size="{7*u}" fill="#fff" fill-opacity=".85">{escape(s["lab"])}</text>',
-
-        f'<text x="{hx}" y="{yy+35*u}" text-anchor="{an}" font-family="{FONT}" '
-        f'font-size="{15*u}" font-weight="800" fill="#fff">{escape(s["val"])}</text>',
-
-        f'<text x="{hx}" y="{yy+47*u}" text-anchor="{an}" font-family="{ff}" '
-        f'font-size="{6.2*u}" fill="#fff" fill-opacity=".9">{escape(s["sub"])}</text>',
-
-        f'<path class="line" d="M{cx+11*u} {yy+68*u} L{cx+40*u} {yy+60*u} '
-        f'L{cx+66*u} {yy+64*u} L{cx+96*u} {yy+54*u} '
-        f'L{cx+122*u} {yy+58*u} L{cx+cw-11*u} {yy+46*u}" '
-        f'fill="none" stroke="#fff" stroke-width="{2*u}" '
-        f'stroke-linecap="round" stroke-linejoin="round" '
-        f'pathLength="1" stroke-dasharray="1"/>'
-    ]
-
-    if rtl and s.get("unit"):
-        p.append(
-            f'<text x="{hx-len(s["val"])*8.3*u-4*u}" y="{yy+35*u}" '
-            f'text-anchor="end" font-family="{ff}" font-size="{8*u}" '
-            f'font-weight="700" fill="#fff" fill-opacity=".9">'
-            f'{escape(s["unit"])}</text>'
-        )
-
-    yy += hh + 12 * u
-
-    if s.get("tiles"):
-        tw = (cw - 3 * 6 * u) / 4
-
-        for i, tl in enumerate(s["tiles"]):
-            tx = cx + ((3 - i) if rtl else i) * (tw + 6 * u)
-
-            p += [
-                f'<rect x="{tx}" y="{yy}" width="{tw}" height="{38*u}" '
-                f'rx="{9*u}" fill="{sc["scard"]}" stroke="{sc["sline"]}"/>',
-
-                f'<rect x="{tx+tw/2-8*u}" y="{yy+6*u}" width="{16*u}" '
-                f'height="{16*u}" rx="{5*u}" fill="{a["acc"][1]}" fill-opacity=".2"/>',
-
-                f'<circle cx="{tx+tw/2}" cy="{yy+14*u}" r="{3*u}" '
-                f'fill="{a["acc"][1]}"/>',
-
-                f'<text x="{tx+tw/2}" y="{yy+32*u}" text-anchor="middle" '
-                f'font-family="{ff}" font-size="{5.6*u}" font-weight="700" '
-                f'fill="{sc["stext"]}">{escape(tl)}</text>'
-            ]
-
-        yy += 46 * u
-
-    else:
-        p.append(
-            f'<text x="{X}" y="{yy+4*u}" text-anchor="{an}" font-family="{ff}" '
-            f'font-size="{8*u}" font-weight="700" fill="{sc["stext"]}">'
-            f'Watchlist</text>'
-        )
-        yy += 10 * u
-
-    for i, (nm, val, col) in enumerate(s["rows"]):
-        p += row(
-            cx, cw, yy + i * 30 * u, u, sc,
-            nm, "", val, col, a["acc"][1],
-            h=25, rtl=rtl
-        )
-
-    return p + nav(sx, sy, sw, sh, sc, u, a)
-
-
-def screen_detail(sx, sy, sw, sh, sc, a, s):
-    u = sw / 200
-    cx = sx + 12 * u
-    cw = sw - 24 * u
-    yy = sy + 30 * u
-    mid = sx + sw / 2
-
-    c0, c1 = s["cover"]
-
-    p = [
-        f'<rect x="{mid-36*u}" y="{yy}" width="{72*u}" height="{98*u}" '
-        f'rx="{7*u}" fill="{c0}"/>',
-
-        f'<rect x="{mid-36*u}" y="{yy+50*u}" width="{72*u}" height="{48*u}" '
-        f'rx="{7*u}" fill="{c1}" fill-opacity=".55"/>',
-
-        f'<circle cx="{mid}" cy="{yy+36*u}" r="{14*u}" '
-        f'fill="#fff" fill-opacity=".3"/>',
-
-        f'<text x="{mid}" y="{yy+120*u}" text-anchor="middle" '
-        f'font-family="{FONT}" font-size="{10*u}" font-weight="800" '
-        f'fill="{sc["stext"]}">{escape(s["title"])}</text>',
-
-        f'<text x="{mid}" y="{yy+132*u}" text-anchor="middle" '
-        f'font-family="{FONT}" font-size="{6*u}" fill="{sc["smuted"]}">'
-        f'{escape(s["sub"])}</text>'
-    ]
-
-    for i, (v, l) in enumerate(s["stats"]):
-        x = cx + cw * (i + .5) / 3
-
-        p += [
-            f'<text x="{x}" y="{yy+152*u}" text-anchor="middle" '
-            f'font-family="{FONT}" font-size="{8*u}" font-weight="800" '
-            f'fill="{sc["stext"]}">{escape(v)}</text>',
-
-            f'<text x="{x}" y="{yy+162*u}" text-anchor="middle" '
-            f'font-family="{FONT}" font-size="{5.4*u}" '
-            f'fill="{sc["smuted"]}">{escape(l)}</text>'
-        ]
-
-    for i, w in enumerate([1, .92, .6]):
-        p.append(
-            f'<rect x="{cx}" y="{yy+174*u+i*8*u}" '
-            f'width="{cw*w}" height="{3.2*u}" rx="{1.6*u}" '
-            f'fill="{sc["smuted"]}" fill-opacity=".35"/>'
-        )
-
-    p += [
-        f'<rect x="{cx}" y="{yy+206*u}" width="{cw}" height="{20*u}" '
-        f'rx="{10*u}" fill="{a["acc"][1]}"/>',
-
-        f'<text x="{mid}" y="{yy+219*u}" text-anchor="middle" '
-        f'font-family="{FONT}" font-size="{7.4*u}" font-weight="700" '
-        f'fill="#fff">{escape(s["btn"])}</text>'
-    ]
-
-    return p + nav(sx, sy, sw, sh, sc, u, a)
-
-
-SCREENS = {
-    "dash": screen_dash,
-    "list": screen_list,
-    "detail": screen_detail
-}
-
-
-def phone(t, x, y, w, dark, a, spec):
-    sc = dict(THEMES["dark" if dark else "light"])
-
-    if a.get("spal"):
-        sc.update(a["spal"])
-
-    h = w * 2.05
-    r = w * .14
-    pad = w * .045
-
-    sx, sy = x + pad, y + pad
-    sw, sh = w - 2 * pad, h - 2 * pad
-    u = sw / 200
-
-    body = SCREENS[spec[0]](sx, sy, sw, sh, sc, a, spec[1])
-    cid = f"ph{int(x)}"
-
-    return (
-        f'<rect x="{x}" y="{y}" width="{w}" height="{h}" '
-        f'rx="{r}" fill="{t["phone"]}" filter="url(#shadow)"/>'
-
-        f'<clipPath id="{cid}">'
-        f'<rect x="{sx}" y="{sy}" width="{sw}" height="{sh}" '
-        f'rx="{r-pad}"/>'
-        f'</clipPath>'
-
-        f'<g clip-path="url(#{cid})">'
-        f'<rect x="{sx}" y="{sy}" width="{sw}" height="{sh}" '
-        f'fill="{sc["screen"]}"/>'
-        + "".join(body)
-        + '</g>'
-
-        f'<rect x="{sx+sw/2-18*u}" y="{sy+6*u}" '
-        f'width="{36*u}" height="{8*u}" rx="{4*u}" '
-        f'fill="{t["phone"]}"/>'
-    )
-
-
-def phones(t, a):
-    sc = a["screens"]
-    dark = t is THEMES["dark"]
-
-    if a["layout"] == "fan3":
-        return (
-            f'<g class="float2">'
-            f'<g transform="rotate(-8 785 305)">'
-            f'{phone(t, 690, 112, 190, dark, a, sc[1])}'
-            f'</g></g>'
-
-            f'<g class="float2">'
-            f'<g transform="rotate(8 1085 305)">'
-            f'{phone(t, 990, 112, 190, dark, a, sc[2])}'
-            f'</g></g>'
-
-            f'<g class="float">'
-            f'{phone(t, 830, 48, 215, dark, a, sc[0])}'
-            f'</g>'
-        )
-
-    return (
-        f'<g class="float">'
-        f'{phone(t, 745, 40, 225, dark, a, sc[0])}'
-        f'</g>'
-
-        f'<g class="float2">'
-        f'{phone(t, 925, 86, 225, not dark, a, sc[1])}'
-        f'</g>'
-    )
-
-
-LOGOS = {
-    "wallet": (
-        '<rect x="-19" y="-13" width="38" height="26" rx="6"/>'
-        '<path d="M8 -3 H19 V6 H8 A4.5 4.5 0 0 1 8 -3Z"/>'
-    ),
-    "chart": (
-        '<path d="M-18 14 L-6 0 L4 8 L18 -14"/>'
-        '<path d="M8 -14 H18 V-4"/>'
-    ),
-    "pyramid": (
-        '<path d="M-20 14 L0 -16 L20 14 Z"/>'
-        '<path d="M-9 14 L0 0 L9 14"/>'
-    ),
-    "book": (
-        '<path d="M-19 -13 H-3 Q0 -13 0 -9 V15 Q0 11 -3 11 H-19 Z"/>'
-        '<path d="M19 -13 H3 Q0 -13 0 -9 V15 Q0 11 3 11 H19 Z"/>'
-    ),
-    "food": (
-        '<circle r="16"/>'
-        '<path d="M-5 -8 V8 M5 -8 V8 M-5 0 H5"/>'
-    )
-}
-
-
-def banner(t, a):
-    W, H = 1200, 560
-
-    chip_svg = []
-    xx, cy = 64, 462
-
-    for c in a["stack"]:
-        w = len(c) * 8.4 + 26
-
-        if xx + w > 650:
-            xx, cy = 64, cy + 40
-
-        chip_svg.append(
-            f'<rect x="{xx}" y="{cy}" width="{w}" height="30" '
-            f'rx="15" fill="{t["chip"]}" stroke="{t["border"]}"/>'
-
-            f'<text x="{xx+w/2}" y="{cy+20}" text-anchor="middle" '
-            f'font-family="{FONT}" font-size="13.5" font-weight="600" '
-            f'fill="{t["text"]}">{escape(c)}</text>'
-        )
-
-        xx += w + 8
-
-    feat_svg = []
-
-    for i, (title, d) in enumerate(a["feats"]):
-        fy = 284 + i * 56
-        col = a["fc"][i]
-
-        feat_svg.append(
-            f'<g class="fadein" style="animation-delay:{.2+i*.15}s">'
-            f'<rect x="64" y="{fy}" width="40" height="40" rx="12" '
-            f'fill="{col}" fill-opacity=".16"/>'
-
-            f'<circle cx="84" cy="{fy+20}" r="7" fill="{col}"/>'
-
-            f'<text x="120" y="{fy+17}" font-family="{FONT}" '
-            f'font-size="18" font-weight="700" fill="{t["text"]}">'
-            f'{escape(title)}</text>'
-
-            f'<text x="120" y="{fy+38}" font-family="{FONT}" '
-            f'font-size="15" fill="{t["muted"]}">{escape(d)}</text>'
-            f'</g>'
-        )
-
-    ar = (
-        f'<text x="646" y="152" text-anchor="end" '
-        f'font-family="{ARFONT}" font-size="50" font-weight="700" '
-        f'fill="{a["acc"][0]}">{a["ar"]}</text>'
-        if a["ar"] else ""
-    )
-
-    name_sz = 48 if len(a["name"]) < 10 else 44
-
-    return f"""<svg xmlns="http://www.w3.org/2000/svg"
-    width="{W}" height="{H}" viewBox="0 0 {W} {H}"
-    role="img" aria-labelledby="t d">
-
-<title id="t">{escape(a['name'])} — featured project</title>
-
-<desc id="d">
-{escape(a['name'])}: {escape(a['tag'])} {escape(' '.join(a['desc']))}
-</desc>
-
-<style>
-    .float {{ animation: float 6s ease-in-out infinite; }}
-    .float2 {{ animation: float 7s ease-in-out -3s infinite; }}
-    .fadein {{ animation: fadein .8s ease-out both; }}
-    .shine {{ animation: shine 5s ease-in-out infinite; }}
-    .line {{ animation: draw 3s ease-out both; }}
-
-    @keyframes float {{
-        0%, 100% {{ transform: translateY(0); }}
-        50% {{ transform: translateY(-12px); }}
-    }}
-
-    @keyframes fadein {{
-        from {{ transform: translateY(8px); }}
-        to {{ transform: none; }}
-    }}
-
-    @keyframes shine {{
-        0%, 100% {{ opacity: .55; }}
-        50% {{ opacity: 1; }}
-    }}
-
-    @keyframes draw {{
-        from {{ stroke-dashoffset: 1; }}
-        to {{ stroke-dashoffset: 0; }}
-    }}
-
-    {REDUCED}
-</style>
-
-{defs(t, a)}
-
-<rect width="{W}" height="{H}" rx="24"
-      fill="{t['card']}" stroke="{t['border']}"/>
-
-<clipPath id="clip">
-    <rect width="{W}" height="{H}" rx="24"/>
-</clipPath>
-
-<g clip-path="url(#clip)">
-    <rect width="{W}" height="{H}" fill="url(#grid)"/>
-
-    <circle class="shine" cx="930" cy="250" r="330"
-            fill="url(#g1)"/>
-
-    <circle class="shine" cx="1150" cy="520" r="200"
-            fill="url(#g2)"/>
-
-    {motif(a['motif'], a)}
+</defs>
+<rect width="{W}" height="{H}" rx="24" fill="{t['card']}" stroke="{t['border']}"/>
+<clipPath id="cl"><rect width="{W}" height="{H}" rx="24"/></clipPath>
+<g clip-path="url(#cl)">
+  <rect width="{W}" height="{H}" fill="url(#gr)"/>
+  <circle cx="960" cy="190" r="260" fill="url(#gl)"/>
 </g>
-
-<g class="fadein">
-    <rect x="64" y="52" width="170" height="28"
-          rx="14" fill="url(#acc)"/>
-
-    <text x="149" y="71" text-anchor="middle"
-          font-family="{FONT}" font-size="13"
-          font-weight="700" fill="#fff"
-          letter-spacing="1">FEATURED PROJECT</text>
-
-    <rect x="64" y="104" width="76" height="76"
-          rx="20" fill="url(#hero)"/>
-
-    <g transform="translate(102 142)"
-       fill="none" stroke="#fff" stroke-width="5"
-       stroke-linecap="round" stroke-linejoin="round">
-        {LOGOS[a['logo']]}
-    </g>
-
-    <text x="160" y="152" font-family="{FONT}"
-          font-size="{name_sz}" font-weight="800"
-          fill="{t['text']}" letter-spacing="-1">
-        {escape(a['name'])}
-    </text>
-
-    {ar}
-
-    <text x="162" y="178" font-family="{FONT}"
-          font-size="17" font-weight="600"
-          fill="{a['acc'][1]}">
-        {escape(a['tag'])}
-    </text>
-
-    <text x="64" y="224" font-family="{FONT}"
-          font-size="17" fill="{t['muted']}">
-        {escape(a['desc'][0])}
-    </text>
-
-    <text x="64" y="246" font-family="{FONT}"
-          font-size="17" fill="{t['muted']}">
-        {escape(a['desc'][1])}
-    </text>
+<text x="58" y="72" font-family="{ARUI}" font-size="38" font-weight="800" fill="{t['text']}">{escape(title_txt)}</text>
+<text x="58" y="102" font-family="{FONT}" font-size="18" font-weight="600" fill="{c0}">{escape(app['tag'])}</text>
+<text x="58" y="134" font-family="{FONT}" font-size="15.5" fill="{t['muted']}">{escape(app['desc'][0])}</text>
+<text x="58" y="156" font-family="{FONT}" font-size="15.5" fill="{t['muted']}">{escape(app['desc'][1])}</text>
+{''.join(feats_svg)}
+{''.join(chips_svg)}
+<g clip-path="url(#cl)">
+  <g class="f1">{p1}</g>
+  <g class="f2">{p2}</g>
 </g>
-
-{''.join(feat_svg)}
-{''.join(chip_svg)}
-{phones(t, a)}
-
 </svg>"""
 
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
-
-    for app in APPS:
-        prefix = (
-            app["slug"]
-            if app["slug"] == "masrofy"
-            else f"card-{app['slug']}"
-        )
-
-        for mode, theme in THEMES.items():
-            filename = f"{prefix}-{mode}.svg"
-            filepath = os.path.join(OUT, filename)
-
-            with open(filepath, "w", encoding="utf-8") as file:
-                file.write(banner(theme, app))
-
-            print(f"Generated: {filename}")
-
-    print("All project banners generated successfully.")
+    for mode, t in THEMES.items():
+        for app in APPS:
+            prefix = "masrofy" if app["slug"] == "masrofy" else f"card-{app['slug']}"
+            fname = f"{prefix}-{mode}.svg"
+            with open(os.path.join(OUT, fname), "w", encoding="utf-8") as f:
+                f.write(render_banner(t, app))
+    print("Generated spotlights:", sorted(os.listdir(OUT)))
