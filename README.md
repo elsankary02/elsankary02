@@ -113,10 +113,11 @@ class MohamedIbrahim {
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=elsankary02&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elsankary02&theme=tokyonight&hide_border=true&layout=compact" />
-</p>
+<div align="center">
+  
+<img src="https://streak-stats.demolab.com?user=elsankary02&theme=tokyonight&hide_border=true&background=0d1117"/>
+
+</div>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
