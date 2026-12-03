@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img alt="Hi, I'm Mohamed Ibrahim — Flutter Developer" src="./assets/header-light.svg" width="100%">
+  <img alt="Mohamed Ibrahim — Flutter Developer" src="./assets/header-light.svg" width="100%">
 </picture>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elsankary02)
@@ -18,15 +18,22 @@ I'm **Mohamed Ibrahim**, a Flutter developer building cross-platform mobile apps
 
 ```dart
 class MohamedIbrahim {
-  final role       = 'Flutter Developer (Freelance)';
-  final location   = 'Mansoura, Egypt';
-  final stack      = ['Flutter', 'Dart', 'BLoC / Cubit', 'Riverpod'];
+  final role         = 'Flutter Developer (Freelance)';
+  final location     = 'Mansoura, Egypt';
+  final stack        = ['Flutter', 'Dart', 'BLoC / Cubit', 'Riverpod'];
   final architecture = ['Clean Architecture', 'MVVM', 'SOLID'];
-  final exploring  = ['PHP', 'Laravel', 'n8n'];
-  final spotlight  = 'Masrofy — personal finance & expense tracker';
+  final exploring    = ['PHP', 'Laravel', 'n8n'];
+  final spotlight    = 'Masrofy — personal finance & expense tracker';
 }
+```
 
-## ⭐ Featured Project
+## 🎯 How I Build
+
+| 🏗️ Clean Structure                                                                                           | ⚡ Smooth UX & RTL                                                                                       | 🔧 Practical & Scalable                                                                               |
+| ------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| Feature-first organization, Clean Architecture, and BLoC/Cubit or Riverpod keep code clear and maintainable. | Responsive layouts, light & dark themes, and full Arabic/English localization built into the experience. | Focused on real user flows, clean API/Firebase integration, and reusable components that grow easily. |
+
+## ⭐ Featured Project: Masrofy
 
 <a href="https://github.com/elsankary02/Masrofy">
   <picture>
@@ -34,6 +41,11 @@ class MohamedIbrahim {
     <img alt="Masrofy — Personal Finance Tracker" src="./assets/masrofy-light.svg" width="100%">
   </picture>
 </a>
+
+**[Masrofy](https://github.com/elsankary02/Masrofy)** is a personal finance tracking app built with Flutter, Cubit, and GoRouter.
+
+- 💰 **Finance overview:** track income, daily expenses, debts, and savings goals clearly.
+- 🌐 **Bilingual & themed:** supports Arabic and English alongside light and dark modes.
 
 ## 🚀 More Projects
 
@@ -78,28 +90,13 @@ class MohamedIbrahim {
 
 ## 🛠️ Tech Stack
 
-**Mobile Development**
-
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-
-**State Management**
-
-![BLoC](https://img.shields.io/badge/BLoC-13B9FD?style=for-the-badge)
-![Riverpod](https://img.shields.io/badge/Riverpod-00A3E0?style=for-the-badge)
-
-**Backend & APIs**
-
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![REST API](https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge)
-![Dio](https://img.shields.io/badge/Dio-0175C2?style=for-the-badge)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+| Area                  | Tools & Technologies                                                                    |
+| --------------------- | --------------------------------------------------------------------------------------- |
+| **Mobile**            | Flutter, Dart, Material Design, Responsive & Adaptive UI, GoRouter, AutoRoute           |
+| **State Management**  | BLoC, Cubit, Riverpod                                                                   |
+| **Architecture**      | Clean Architecture, MVVM, SOLID Principles, Design Patterns                             |
+| **Backend & Storage** | Firebase (Auth, Firestore, Push Notifications), REST APIs, Dio, Hive, SharedPreferences |
+| **Tools & Learning**  | Git, GitHub, VS Code, Android Studio, Postman, Figma · Learning PHP & Laravel           |
 
 ## 📊 GitHub Stats
 
@@ -112,4 +109,3 @@ class MohamedIbrahim {
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
   <img alt="Thanks for stopping by" src="./assets/footer-light.svg" width="100%">
 </picture>
-```
