@@ -51,11 +51,6 @@ class MohamedIbrahim extends FlutterDeveloper {
   </picture>
 </a>
 
-**[Masrofy](https://github.com/elsankary02/Masrofy)** is a personal finance tracking app built with Flutter, Cubit, and GoRouter.
-
-- 💰 **Finance overview:** track income, daily expenses, debts, and savings goals clearly.
-- 🌐 **Bilingual & themed:** supports Arabic and English alongside light and dark modes.
-
 ## 🚀 More Projects
 
 <table>
