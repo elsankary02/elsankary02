@@ -1,31 +1,96 @@
-[![MasterHead](https://raw.githubusercontent.com/Potential17/Potential17/master/user%20(2).gif)](https://rishavchanda.io)
+<div align="center">
 
-<h1 align="center">Hi 👋, I'm Mohamed Ibrahim</h1>
-<h3 align="center">A passionate Flutter developer from Mansoura, Egypt.</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Hi, I'm Mohamed Ibrahim — Flutter Developer" src="assets/header-light.svg" width="100%">
+</picture>
 
-# 💫 About Me:
- 🔭 I’m currently working on building cross-platform mobile apps with **Flutter**.<br> 👯 I’m looking to collaborate on **Flutter projects** and mobile development teams.<br> 🌱 I’m currently learning **Laravel** backend development and advanced **Clean Architecture**.<br> 💬 Ask me about Flutter, Dart, Clean Architecture, MVVM, and REST APIs.<br> ⚡ Fun fact: I love turning complex UI designs into buttery-smooth, responsive mobile interfaces!
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elsankary02)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/elsankary02)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sankary.02)
+[![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61589600351820)
 
+</div>
 
-# 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61589600351820) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/elsankary02) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elsankary02)
+## 💫 About Me
 
-# 💻 Tech Stack:
- ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
- 
-# 📊 GitHub Stats:
+- 👨‍💻 Flutter Developer building cross-platform mobile applications.
+- 📱 Focused on clean code, maintainable architecture, and practical app development.
+- 🌱 Currently deepening my knowledge of Flutter and exploring AI Automation.
+- 🤝 Open to collaborating on Flutter projects and connecting with other developers.
+
+## ⭐ Featured Project
+
+<a href="https://github.com/elsankary02/Masrofy">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/masrofy-dark.svg">
+  <img alt="Masrofy — Personal Finance Tracker" src="assets/masrofy-light.svg" width="100%">
+</picture>
+</a>
+
+## 🚀 More Projects
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/elsankary02/invesier_app">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/invesier-dark.svg">
+          <img alt="Invesier" src="assets/invesier-light.svg">
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/elsankary02/dalel_app">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-dalel-dark.svg">
+          <img alt="Dalel" src="assets/card-dalel-light.svg">
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/elsankary02/bookly">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-bookly-dark.svg">
+          <img alt="Bookly" src="assets/card-bookly-light.svg">
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/elsankary02/food_ninja">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-food_ninja-dark.svg">
+          <img alt="Food Ninja" src="assets/card-food_ninja-light.svg">
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
+
+## 🛠️ Tech Stack
+
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![REST API](https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge)
+![Dio](https://img.shields.io/badge/Dio-0175C2?style=for-the-badge)
+![BLoC](https://img.shields.io/badge/BLoC-13B9FD?style=for-the-badge)
+![Riverpod](https://img.shields.io/badge/Riverpod-00A3E0?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+## 📊 GitHub Stats
+
 <p align="center">
-  <table>
-    <tr>
-      <td align="center"><img src="https://github-readme-stats.shion.dev/api?username=elsankary02&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false" /></td>
-      <td align="center"><img src="https://streak-stats.demolab.com/?user=elsankary02&theme=tokyonight&hide_border=false" /></td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center"><img src="https://github-readme-stats.shion.dev/api/top-langs/?username=elsankary02&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact" /></td>
-    </tr>
-  </table>
+  <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=elsankary02&show_icons=true&theme=tokyonight&hide_border=true&count_private=false">
+  <img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elsankary02&theme=tokyonight&hide_border=true&layout=compact">
 </p>
 
-# ✍️ Random Dev Quote:
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img alt="Thanks for stopping by" src="assets/footer-light.svg" width="100%">
+</picture>

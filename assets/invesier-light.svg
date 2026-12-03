@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+<title id="t">Invesier — featured project</title>
+<desc id="d">Invesier is a Flutter investment app built with Riverpod code generation, AutoRoute, Dio and advanced animations.</desc>
+<style>
+  .float { animation: float 6s ease-in-out infinite; }
+  .float2 { animation: float 7s ease-in-out -3s infinite; }
+  .fadein { animation: fadein .8s ease-out both; }
+  .shine { animation: shine 5s ease-in-out infinite; }
+  .line { animation: draw 3s ease-out both; }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+  @keyframes fadein { from { transform: translateY(8px); } to { transform: none; } }
+  @keyframes shine { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+  @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+
+<defs>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#13B9FD"/><stop offset=".55" stop-color="#6366F1"/><stop offset="1" stop-color="#06B6D4"/>
+  </linearGradient>
+  <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0369A1"/><stop offset="1" stop-color="#4F46E5"/>
+  </linearGradient>
+  <radialGradient id="g1"><stop offset="0" stop-color="#13B9FD" stop-opacity="0.28"/><stop offset="1" stop-color="#13B9FD" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2"><stop offset="0" stop-color="#6366F1" stop-opacity="0.28"/><stop offset="1" stop-color="#6366F1" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#1F2328" stroke-opacity="0.045"/>
+  </pattern>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+    <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity=".28"/>
+  </filter>
+</defs>
+<rect width="1200" height="560" rx="24" fill="#F6F8FA" stroke="#D0D7DE"/>
+<clipPath id="clip"><rect width="1200" height="560" rx="24"/></clipPath>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="560" fill="url(#grid)"/>
+  <circle class="shine" cx="930" cy="250" r="330" fill="url(#g1)"/>
+  <circle class="shine" cx="1150" cy="520" r="200" fill="url(#g2)"/>
+</g>
+<g class="fadein">
+  <rect x="64" y="52" width="170" height="28" rx="14" fill="url(#acc)"/>
+  <text x="149" y="71" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" letter-spacing="1">FEATURED PROJECT</text>
+  <rect x="64" y="104" width="76" height="76" rx="20" fill="url(#hero)"/>
+  <path d="M88 156 L102 140 L114 148 L128 126" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="160" y="152" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" fill="#1F2328" letter-spacing="-1">Invesier</text>
+  <text x="162" y="178" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="url(#acc)">Invest smarter, one tap at a time.</text>
+  <text x="64" y="224" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#59636E">A professional, dynamic investment app built with Flutter —</text>
+  <text x="64" y="246" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#59636E">clean architecture, typed state and smooth animations.</text>
+</g>
+<g class="fadein" style="animation-delay:0.2s"><rect x="64" y="284" width="40" height="40" rx="12" fill="#22C55E" fill-opacity=".16"/><circle cx="84" cy="304" r="7" fill="#22C55E"/><text x="120" y="301" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#1F2328">Portfolio overview</text><text x="120" y="322" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#59636E">Balance, performance and a clean watchlist.</text></g><g class="fadein" style="animation-delay:0.35s"><rect x="64" y="340" width="40" height="40" rx="12" fill="#13B9FD" fill-opacity=".16"/><circle cx="84" cy="360" r="7" fill="#13B9FD"/><text x="120" y="357" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#1F2328">Typed state &amp; routing</text><text x="120" y="378" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#59636E">Riverpod code generation with AutoRoute.</text></g><g class="fadein" style="animation-delay:0.5s"><rect x="64" y="396" width="40" height="40" rx="12" fill="#F59E0B" fill-opacity=".16"/><circle cx="84" cy="416" r="7" fill="#F59E0B"/><text x="120" y="413" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#1F2328">Polished motion</text><text x="120" y="434" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#59636E">Advanced animations and live API data via Dio.</text></g>
+<rect x="64" y="462" width="84.80000000000001" height="30" rx="15" fill="#EAEEF2" stroke="#D0D7DE"/><text x="106.4" y="482" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1F2328">Flutter</text><rect x="156.8" y="462" width="177.20000000000002" height="30" rx="15" fill="#EAEEF2" stroke="#D0D7DE"/><text x="245.40000000000003" y="482" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1F2328">Riverpod (codegen)</text><rect x="342.0" y="462" width="101.60000000000001" height="30" rx="15" fill="#EAEEF2" stroke="#D0D7DE"/><text x="392.8" y="482" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1F2328">AutoRoute</text><rect x="451.6" y="462" width="51.2" height="30" rx="15" fill="#EAEEF2" stroke="#D0D7DE"/><text x="477.20000000000005" y="482" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1F2328">Dio</text><rect x="510.8" y="462" width="110.0" height="30" rx="15" fill="#EAEEF2" stroke="#D0D7DE"/><text x="565.8" y="482" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1F2328">Animations</text><rect x="64" y="502" width="126.80000000000001" height="30" rx="15" fill="#EAEEF2" stroke="#D0D7DE"/><text x="127.4" y="522" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1F2328">Light &amp; Dark</text>
+<g class="float"><rect x="745" y="40" width="225" height="461.24999999999994" rx="31.500000000000004" fill="#1F2328" filter="url(#shadow)"/>
+<rect x="755.125" y="50.125" width="204.75" height="440.99999999999994" rx="21.375000000000004" fill="#F6F7FB"/>
+<rect x="839.0725" y="56.2675" width="36.855" height="8.19" rx="4.095" fill="#1F2328"/>
+<text x="767.41" y="84.9325" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="7.678125" fill="#575B6A">Good morning</text>
+<text x="767.41" y="98.24125000000001" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.285" font-weight="700" fill="#13141A">Portfolio</text>
+<circle cx="937.3525" cy="90.05125000000001" r="9.21375" fill="#13B9FD" fill-opacity=".18"/>
+<text x="937.3525" y="94.14625000000001" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.237499999999999" font-weight="700" fill="#0284C7">M</text>
+<rect x="767.41" y="109.5025" width="180.18" height="79.85249999999999" rx="12.285" fill="url(#hero)"/>
+<text x="778.67125" y="126.90625" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="7.16625" fill="#fff" fill-opacity=".85">Total balance</text>
+<text x="778.67125" y="144.31" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.3325" font-weight="700" fill="#fff">$12,480</text>
+<text x="778.67125" y="156.595" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="6.654375" fill="#A7F3D0">▲ 4.2% this week</text>
+<path class="line" d="M778.67125 179.1175 L808.36 170.9275 L834.9775 175.02249999999998 L865.6899999999999 164.785 L892.3075 168.88 L936.3287499999999 156.595" fill="none" stroke="#fff" stroke-width="2.0475" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/>
+<text x="767.41" y="205.73499999999999" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="8.19" font-weight="700" fill="#13141A">Watchlist</text>
+<rect x="767.41" y="211.8775" width="180.18" height="25.59375" rx="8.19" fill="#FFFFFF" stroke="#E3E4ED"/>
+<circle cx="781.7425" cy="224.674375" r="6.1425" fill="#13B9FD" fill-opacity=".2"/>
+<text x="794.0274999999999" y="227.745625" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="7.16625" font-weight="600" fill="#13141A">Gold</text>
+<text x="938.3762499999999" y="227.745625" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="7.16625" font-weight="700" fill="#16A34A">+1.8%</text>
+<rect x="767.41" y="242.59" width="180.18" height="25.59375" rx="8.19" fill="#FFFFFF" stroke="#E3E4ED"/>
+<circle cx="781.7425" cy="255.386875" r="6.1425" fill="#13B9FD" fill-opacity=".2"/>
+<text x="794.0274999999999" y="258.458125" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="7.16625" font-weight="600" fill="#13141A">Tech fund</text>
+<text x="938.3762499999999" y="258.458125" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="7.16625" font-weight="700" fill="#16A34A">+3.4%</text>
+<rect x="767.41" y="273.3025" width="180.18" height="25.59375" rx="8.19" fill="#FFFFFF" stroke="#E3E4ED"/>
+<circle cx="781.7425" cy="286.099375" r="6.1425" fill="#13B9FD" fill-opacity=".2"/>
+<text x="794.0274999999999" y="289.17062500000003" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="7.16625" font-weight="600" fill="#13141A">Bonds</text>
+<text x="938.3762499999999" y="289.17062500000003" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="7.16625" font-weight="700" fill="#DC2626">-0.6%</text>
+<rect x="755.125" y="460.41249999999997" width="204.75" height="30.7125" fill="#FFFFFF"/>
+<rect x="764.33875" y="466.55499999999995" width="22.522499999999997" height="11.261249999999999" rx="5.630624999999999" fill="#13B9FD" fill-opacity=".22"/>
+<circle cx="775.6" cy="472.18562499999996" r="3.07125" fill="#0284C7"/>
+<rect x="768.43375" y="480.8875" width="14.3325" height="2.457" rx="1.2285" fill="#575B6A" fill-opacity=".6"/>
+<circle cx="816.55" cy="472.18562499999996" r="3.07125" fill="#575B6A"/>
+<rect x="809.38375" y="480.8875" width="14.3325" height="2.457" rx="1.2285" fill="#575B6A" fill-opacity=".6"/>
+<circle cx="857.5" cy="472.18562499999996" r="3.07125" fill="#575B6A"/>
+<rect x="850.33375" y="480.8875" width="14.3325" height="2.457" rx="1.2285" fill="#575B6A" fill-opacity=".6"/>
+<circle cx="898.45" cy="472.18562499999996" r="3.07125" fill="#575B6A"/>
+<rect x="891.28375" y="480.8875" width="14.3325" height="2.457" rx="1.2285" fill="#575B6A" fill-opacity=".6"/>
+<circle cx="939.4" cy="472.18562499999996" r="3.07125" fill="#575B6A"/>
+<rect x="932.23375" y="480.8875" width="14.3325" height="2.457" rx="1.2285" fill="#575B6A" fill-opacity=".6"/></g>
+<g class="float2"><rect x="925" y="86" width="225" height="461.24999999999994" rx="31.500000000000004" fill="#1F2328" filter="url(#shadow)"/>
+<rect x="935.125" y="96.125" width="204.75" height="440.99999999999994" rx="21.375000000000004" fill="#0E0F13"/>
+<rect x="1019.0725" y="102.2675" width="36.855" height="8.19" rx="4.095" fill="#1F2328"/>
+<text x="947.41" y="130.9325" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="7.678125" fill="#A2A6B6">Good morning</text>
+<text x="947.41" y="144.24125" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.285" font-weight="700" fill="#ECEDF3">Portfolio</text>
+<circle cx="1117.3525" cy="136.05125" r="9.21375" fill="#13B9FD" fill-opacity=".18"/>
+<text x="1117.3525" y="140.14625" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.237499999999999" font-weight="700" fill="#0284C7">M</text>
+<rect x="947.41" y="155.5025" width="180.18" height="79.85249999999999" rx="12.285" fill="url(#hero)"/>
+<text x="958.67125" y="172.90625" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="7.16625" fill="#fff" fill-opacity=".85">Total balance</text>
+<text x="958.67125" y="190.31" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.3325" font-weight="700" fill="#fff">$12,480</text>
+<text x="958.67125" y="202.595" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="6.654375" fill="#A7F3D0">▲ 4.2% this week</text>
+<path class="line" d="M958.67125 225.1175 L988.36 216.9275 L1014.9775 221.02249999999998 L1045.69 210.785 L1072.3075 214.88 L1116.32875 202.595" fill="none" stroke="#fff" stroke-width="2.0475" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/>
+<text x="947.41" y="251.73499999999999" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="8.19" font-weight="700" fill="#ECEDF3">Watchlist</text>
+<rect x="947.41" y="257.8775" width="180.18" height="25.59375" rx="8.19" fill="#16171D" stroke="#2A2D37"/>
+<circle cx="961.7425" cy="270.674375" r="6.1425" fill="#13B9FD" fill-opacity=".2"/>
+<text x="974.0274999999999" y="273.745625" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="7.16625" font-weight="600" fill="#ECEDF3">Gold</text>
+<text x="1118.37625" y="273.745625" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="7.16625" font-weight="700" fill="#16A34A">+1.8%</text>
+<rect x="947.41" y="288.59" width="180.18" height="25.59375" rx="8.19" fill="#16171D" stroke="#2A2D37"/>
+<circle cx="961.7425" cy="301.386875" r="6.1425" fill="#13B9FD" fill-opacity=".2"/>
+<text x="974.0274999999999" y="304.458125" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="7.16625" font-weight="600" fill="#ECEDF3">Tech fund</text>
+<text x="1118.37625" y="304.458125" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="7.16625" font-weight="700" fill="#16A34A">+3.4%</text>
+<rect x="947.41" y="319.3025" width="180.18" height="25.59375" rx="8.19" fill="#16171D" stroke="#2A2D37"/>
+<circle cx="961.7425" cy="332.099375" r="6.1425" fill="#13B9FD" fill-opacity=".2"/>
+<text x="974.0274999999999" y="335.17062500000003" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="7.16625" font-weight="600" fill="#ECEDF3">Bonds</text>
+<text x="1118.37625" y="335.17062500000003" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="7.16625" font-weight="700" fill="#DC2626">-0.6%</text>
+<rect x="935.125" y="506.4125" width="204.75" height="30.7125" fill="#16171D"/>
+<rect x="944.33875" y="512.5550000000001" width="22.522499999999997" height="11.261249999999999" rx="5.630624999999999" fill="#13B9FD" fill-opacity=".22"/>
+<circle cx="955.6" cy="518.1856250000001" r="3.07125" fill="#0284C7"/>
+<rect x="948.43375" y="526.8875" width="14.3325" height="2.457" rx="1.2285" fill="#A2A6B6" fill-opacity=".6"/>
+<circle cx="996.55" cy="518.1856250000001" r="3.07125" fill="#A2A6B6"/>
+<rect x="989.38375" y="526.8875" width="14.3325" height="2.457" rx="1.2285" fill="#A2A6B6" fill-opacity=".6"/>
+<circle cx="1037.5" cy="518.1856250000001" r="3.07125" fill="#A2A6B6"/>
+<rect x="1030.33375" y="526.8875" width="14.3325" height="2.457" rx="1.2285" fill="#A2A6B6" fill-opacity=".6"/>
+<circle cx="1078.45" cy="518.1856250000001" r="3.07125" fill="#A2A6B6"/>
+<rect x="1071.28375" y="526.8875" width="14.3325" height="2.457" rx="1.2285" fill="#A2A6B6" fill-opacity=".6"/>
+<circle cx="1119.4" cy="518.1856250000001" r="3.07125" fill="#A2A6B6"/>
+<rect x="1112.23375" y="526.8875" width="14.3325" height="2.457" rx="1.2285" fill="#A2A6B6" fill-opacity=".6"/></g>
+</svg>
