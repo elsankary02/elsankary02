@@ -17,9 +17,9 @@
 I'm **Mohamed Ibrahim**, a Flutter developer building cross-platform mobile apps with clean architecture, predictable state management, and smooth user experiences.
 
 ```dart
-class MohamedIbrahim {
-  final role         = 'Flutter Developer (Freelance)';
-  final location     = 'Mansoura, Egypt';
+class MohamedIbrahim extends FlutterDeveloper {
+  final role         = 'Flutter Developer';
+  final location     = 'Mansoura, Egypt 🇪🇬';
   final stack        = ['Flutter', 'Dart', 'BLoC / Cubit', 'Riverpod'];
   final architecture = ['Clean Architecture', 'MVVM', 'SOLID'];
   final exploring    = ['PHP', 'Laravel', 'n8n'];
