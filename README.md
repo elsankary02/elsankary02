@@ -97,9 +97,9 @@ class MohamedIbrahim {
   </tr>
 </table>
 
-<div align="center">
-
 ## 🛠️ Tech Stack
+
+<div align="center">
 
 | Area                  | Tools & Technologies                                                                    |
 | --------------------- | --------------------------------------------------------------------------------------- |
@@ -109,7 +109,7 @@ class MohamedIbrahim {
 | **Backend & Storage** | Firebase (Auth, Firestore, Push Notifications), REST APIs, Dio, Hive, SharedPreferences |
 | **Tools & Learning**  | Git, GitHub, VS Code, Android Studio, Postman, Figma · Learning PHP & Laravel           |
 
-</div align="center">
+</div>
 
 ## 📊 GitHub Stats
 
