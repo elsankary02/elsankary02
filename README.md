@@ -109,7 +109,7 @@ class MohamedIbrahim {
 | **Backend & Storage** | Firebase (Auth, Firestore, Push Notifications), REST APIs, Dio, Hive, SharedPreferences |
 | **Tools & Learning**  | Git, GitHub, VS Code, Android Studio, Postman, Figma · Learning PHP & Laravel           |
 
-</div>
+</div align="center">
 
 ## 📊 GitHub Stats
 
