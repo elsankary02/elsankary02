@@ -1,3 +1,4 @@
+```markdown
 <div align="center">
 
 <picture>
@@ -15,8 +16,8 @@
 ## 💫 About Me
 
 - 👨‍💻 Flutter Developer building cross-platform mobile applications.
-- 📱 Focused on clean code, maintainable architecture, and practical app development.
-- 🌱 Currently deepening my knowledge of Flutter and exploring AI Automation.
+- 🏗️ Focused on clean code, maintainable architecture, and practical app development.
+- 🌱 Continuously learning and improving my Flutter and Dart skills.
 - 🤝 Open to collaborating on Flutter projects and connecting with other developers.
 
 ## ⭐ Featured Project
@@ -36,7 +37,7 @@
       <a href="https://github.com/elsankary02/invesier_app">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/invesier-dark.svg">
-          <img alt="Invesier" src="assets/invesier-light.svg">
+          <img alt="Invesier" src="assets/invesier-light.svg" width="100%">
         </picture>
       </a>
     </td>
@@ -44,7 +45,7 @@
       <a href="https://github.com/elsankary02/dalel_app">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/card-dalel-dark.svg">
-          <img alt="Dalel" src="assets/card-dalel-light.svg">
+          <img alt="Dalel" src="assets/card-dalel-light.svg" width="100%">
         </picture>
       </a>
     </td>
@@ -54,7 +55,7 @@
       <a href="https://github.com/elsankary02/bookly">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/card-bookly-dark.svg">
-          <img alt="Bookly" src="assets/card-bookly-light.svg">
+          <img alt="Bookly" src="assets/card-bookly-light.svg" width="100%">
         </picture>
       </a>
     </td>
@@ -62,7 +63,7 @@
       <a href="https://github.com/elsankary02/food_ninja">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/card-food_ninja-dark.svg">
-          <img alt="Food Ninja" src="assets/card-food_ninja-light.svg">
+          <img alt="Food Ninja" src="assets/card-food_ninja-light.svg" width="100%">
         </picture>
       </a>
     </td>
@@ -71,13 +72,24 @@
 
 ## 🛠️ Tech Stack
 
+**Mobile Development**
+
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+
+**State Management**
+
+![BLoC](https://img.shields.io/badge/BLoC-13B9FD?style=for-the-badge)
+![Riverpod](https://img.shields.io/badge/Riverpod-00A3E0?style=for-the-badge)
+
+**Backend & APIs**
+
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![REST API](https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge)
 ![Dio](https://img.shields.io/badge/Dio-0175C2?style=for-the-badge)
-![BLoC](https://img.shields.io/badge/BLoC-13B9FD?style=for-the-badge)
-![Riverpod](https://img.shields.io/badge/Riverpod-00A3E0?style=for-the-badge)
+
+**Tools**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
@@ -94,3 +106,4 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
   <img alt="Thanks for stopping by" src="assets/footer-light.svg" width="100%">
 </picture>
+```
