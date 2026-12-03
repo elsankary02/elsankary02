@@ -29,9 +29,18 @@ class MohamedIbrahim {
 
 ## 🎯 How I Build
 
-| 🏗️ Clean Structure                                                                                           | ⚡ Smooth UX & RTL                                                                                       | 🔧 Practical & Scalable                                                                               |
-| ------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| Feature-first organization, Clean Architecture, and BLoC/Cubit or Riverpod keep code clear and maintainable. | Responsive layouts, light & dark themes, and full Arabic/English localization built into the experience. | Focused on real user flows, clean API/Firebase integration, and reusable components that grow easily. |
+<table>
+  <tr>
+    <th align="center" width="33%">🏗️ Clean Structure</th>
+    <th align="center" width="33%">⚡ Smooth UX &amp; RTL</th>
+    <th align="center" width="34%">🔧 Practical &amp; Scalable</th>
+  </tr>
+  <tr>
+    <td align="center">Feature-first organization, Clean Architecture, and BLoC/Cubit or Riverpod keep code clear and maintainable.</td>
+    <td align="center">Responsive layouts, light &amp; dark themes, and full Arabic/English localization built into the experience.</td>
+    <td align="center">Focused on real user flows, clean API/Firebase integration, and reusable components that grow easily.</td>
+  </tr>
+</table>
 
 ## ⭐ Featured Project: Masrofy
 
