@@ -12,12 +12,33 @@
 
 </div>
 
-## 💫 About Me
+<div align="center">
 
-- 👨‍💻 Flutter Developer building cross-platform mobile applications.
-- 🏗️ Focused on clean code, maintainable architecture, and practical app development.
-- 🌱 Continuously learning and improving my Flutter and Dart skills.
-- 🤝 Open to collaborating on Flutter projects and connecting with other developers.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img alt="Hi, I'm Mohamed Ibrahim — Flutter Developer" src="./assets/header-light.svg" width="100%">
+</picture>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elsankary02)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/elsankary02)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://elsankary02.vercel.app)
+[![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61589600351820)
+
+</div>
+
+## 👋 About Me
+
+I'm **Mohamed Ibrahim**, a Flutter developer building cross-platform mobile apps with clean architecture, predictable state management, and smooth user experiences.
+
+```dart
+class MohamedIbrahim {
+  final role       = 'Flutter Developer (Freelance)';
+  final location   = 'Mansoura, Egypt';
+  final stack      = ['Flutter', 'Dart', 'BLoC / Cubit', 'Riverpod'];
+  final architecture = ['Clean Architecture', 'MVVM', 'SOLID'];
+  final exploring  = ['PHP', 'Laravel', 'n8n'];
+  final spotlight  = 'Masrofy — personal finance & expense tracker';
+}
 
 ## ⭐ Featured Project
 
@@ -105,3 +126,4 @@
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
   <img alt="Thanks for stopping by" src="./assets/footer-light.svg" width="100%">
 </picture>
+```
